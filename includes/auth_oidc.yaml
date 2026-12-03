@@ -17,7 +17,7 @@
 # users are created as separate Home Assistant users on first sign-in. Permissions are only set on
 # the FIRST login, so changing someone's Keycloak group later does not change their HA role.
 client_id: home-assistant
-discovery_url: https://keycloak.powell.place/realms/inferno/.well-known/openid-configuration
+discovery_url: https://auth.powell.place/realms/inferno/.well-known/openid-configuration
 
 claims:
   display_name: name
