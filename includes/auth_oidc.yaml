@@ -16,6 +16,11 @@
 # local user). The local "Brian" owner account keeps its password login as a break-glass path; OIDC
 # users are created as separate Home Assistant users on first sign-in. Permissions are only set on
 # the FIRST login, so changing someone's Keycloak group later does not change their HA role.
+#
+# Changing the Keycloak host (the issuer) orphans every linked user: the integration identifies a user
+# by sha256("<issuer>.<keycloak sub>"), so the same person hashes to a new id and gets a fresh, regular
+# Home Assistant user on next login. Moving the host once (keycloak -> auth.powell.place) needed the
+# stored credential subs rewritten with Home Assistant stopped. Plan for that before renaming again.
 client_id: home-assistant
 discovery_url: https://auth.powell.place/realms/inferno/.well-known/openid-configuration
 

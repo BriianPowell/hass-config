@@ -4,5 +4,9 @@
 - name: Brian
   id: brian
   user_id: 1da5d785c7ee416c89e29f12dcf427bb
+  # Companion app (GPS) plus the UniFi Wi-Fi tracker: a router tracker that reads "home" wins over GPS,
+  # so being on the home Wi-Fi counts as home even when GPS is off or inaccurate. The Wi-Fi one is
+  # disabled by default; enable it under Settings > Entities.
   device_trackers:
     - device_tracker.boog
+    - device_tracker.boog_iphone

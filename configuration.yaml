@@ -17,7 +17,6 @@ automation ui: !include automations.yaml
 scene: !include scenes.yaml
 script: !include scripts.yaml
 person: !include includes/persons.yaml
-zone: !include includes/zones.yaml
 group: !include includes/wifi_client_groups.yaml
 sensor: !include includes/sensors.yaml
 utility_meter: !include includes/utility_meter.yaml

@@ -2,3 +2,6 @@ namespace: hass
 filter:
   include_domains:
     - sensor
+    # Alerting: binary_sensor.dmp_wan_online and the smart-plug switches (k3s-collective rules.yaml).
+    - binary_sensor
+    - switch
