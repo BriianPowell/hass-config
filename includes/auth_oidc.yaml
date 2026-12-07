@@ -23,6 +23,9 @@
 # stored credential subs rewritten with Home Assistant stopped. Plan for that before renaming again.
 client_id: home-assistant
 discovery_url: https://auth.powell.place/realms/inferno/.well-known/openid-configuration
+# Must match the signing algorithm of the Keycloak client (k3s-collective, clients/home-assistant.yaml);
+# the integration rejects a token signed with any other one. Default is RS256.
+id_token_signing_alg: ES256
 
 claims:
   display_name: name
